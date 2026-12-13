@@ -1,0 +1,21 @@
+--- a/wechatauto/guia.py
++++ b/wechatauto/guia.py
+@@ -191,7 +191,7 @@
+ MAIN_TITLE_KEYWORDS = ('微信', 'Weixin', 'WeChat')
+ 
+ # 布局校准配置目录：~/.wechatauto/layout-<机器标识>.json
+-LAYOUT_CONFIG_DIR = os.path.join(os.path.expanduser('~'), '.wechatauto')
++LAYOUT_CONFIG_DIR = (os.path.join(os.environ['WECHATAUTO_STATE_DIR'], 'home') if os.environ.get('WECHATAUTO_STATE_DIR') else os.path.join(os.path.expanduser('~'), '.wechatauto'))
+ 
+ 
+ def _layout_profile(w: int, h: int) -> str:
+@@ -434,7 +434,8 @@
+         from winsdk.windows.storage import StorageFile
+ 
+         async def _run() -> List[Tuple[str, int, int, int, int]]:
+-            tmp = os.path.join(tempfile.gettempdir(), 'wechatauto_ocr_tmp.png')
++            tmp = os.path.join(os.environ.get('WECHATAUTO_STATE_DIR') or tempfile.gettempdir(),
++                               'wechatauto_ocr_tmp.png')
+             image.save(tmp)
+             f = await StorageFile.get_file_from_path_async(tmp)
+             s = await f.open_async(0)

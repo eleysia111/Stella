@@ -1,0 +1,20 @@
+--- a/wechatauto/logger.py
++++ b/wechatauto/logger.py
+@@ -4,6 +4,7 @@
+ import colorama
+ from pathlib import Path
+ from datetime import datetime
++import os
+ import sys
+ import io
+ 
+@@ -77,7 +78,8 @@
+             return
+ 
+         # 文件处理器（无颜色）
+-        log_dir = Path("wechatauto_logs")
++        state = os.environ.get("WECHATAUTO_STATE_DIR")
++        log_dir = Path(state) / "logs" if state else Path("wechatauto_logs")
+         log_dir.mkdir(parents=True, exist_ok=True)
+ 
+         # 使用当前时间创建日志文件

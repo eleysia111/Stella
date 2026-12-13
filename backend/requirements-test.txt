@@ -1,0 +1,6 @@
+# Test-only dependencies for the API gate (backend/run_tests.py). Not a sidecar input:
+# packaging/requirements-build.txt and constraints-win-x64.txt must not list these.
+# pytest-xdist: user decision 2026-11-24 (v1.1.2), reverses the K5 "no xdist" ruling.
+-r requirements.txt
+pytest-xdist==3.8.0
+execnet==2.1.2

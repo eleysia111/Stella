@@ -1,0 +1,46 @@
+{
+  "name": "stella-frontend",
+  "version": "0.1.0",
+  "description": "Stella Desktop Manager - Frontend Application",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "test:api-contract": "node --test tests/api-contract.test.mjs tests/api-routes.test.mjs tests/companion-status-fixture.test.mjs tests/constellation-fixture.test.mjs tests/console-fixture.test.mjs tests/providers-fixture.test.mjs tests/settings-diagnostics-fixture.test.mjs tests/roles-fixture.test.mjs tests/role-studio-fixture.test.mjs tests/notebook-fixture.test.mjs tests/role-generation-fixture.test.mjs tests/schedule-fixture.test.mjs tests/wechat-channel-fixture.test.mjs tests/data-import-fixture.test.mjs tests/stickers-fixture.test.mjs tests/sticker-drawing-fixture.test.mjs tests/contact-identity-fixture.test.mjs tests/surfing-fixture.test.mjs",
+    "fixture:memory-2.0": "node tests/fixtures/memory-2.0-fixture-server.mjs",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit",
+    "verify": "npm run type-check && npm run test:api-contract && npm run test:infra && npm run test:ui-guard && npm run build",
+    "test:ui-guard": "node --test tests/ui-guard.test.mjs",
+    "test:infra": "node --test tests/infra.test.mjs tests/providers-ui.test.mjs tests/generation-draft.test.mjs tests/generation-forms.test.mjs tests/relationship-tier.test.mjs tests/proactive-status.test.mjs tests/inbound-media.test.mjs tests/send-pause-notice.test.mjs tests/send-diagnostics.test.mjs tests/log-detail-text.test.mjs tests/memory-presentation.test.mjs tests/contact-identity.test.mjs tests/surfing-presentation.test.mjs tests/fact-text.test.mjs",
+    "tauri": "tauri",
+    "sidecar:prepare": "node scripts/sidecar.mjs prepare",
+    "sidecar:verify": "node scripts/sidecar.mjs verify",
+    "sidecar:prepare:release": "node scripts/sidecar.mjs prepare --lock sidecar.release.json",
+    "tauri:build:release": "tauri build --config src-tauri/tauri.release.conf.json",
+    "release:check": "node scripts/release-check.mjs"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@tauri-apps/api": "^2.12.4",
+    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-notification": "^2.8.1",
+    "axios": "^1.6.2",
+    "cropperjs": "1.7.0",
+    "element-plus": "^2.14.7",
+    "monaco-editor": "0.52.2",
+    "pinia": "^2.1.6",
+    "three": "^0.160.1",
+    "vue": "^3.3.13",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.4",
+    "@types/node": "^20.10.5",
+    "@types/three": "^0.160.0",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "5.3.3",
+    "vite": "^5.0.7",
+    "vue-tsc": "^1.8.22"
+  }
+}

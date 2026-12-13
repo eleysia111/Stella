@@ -1,0 +1,7 @@
+# Install/sync with: uv pip sync --python .venv/Scripts/python.exe this-file
+-c constraints-win-x64.txt
+-r constraints-win-x64.txt
+-r ../requirements.txt
+PyInstaller==6.16.0
+pyinstaller-hooks-contrib==2026.10
+pypdf==5.9.0

@@ -1,0 +1,50 @@
+# Complete Windows x64 build environment, captured from the verified build venv.
+# Bridge dependencies (N8 §3.2) carry the SHA-256 of the exact Windows wheel; install offline only.
+altgraph==0.17.5
+annotated-types==0.8.0
+anyio==4.16.0
+certifi==2026.10.23
+cffi==2.1.1 --hash=sha256:f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a
+click==8.5.1
+colorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
+comtypes==1.4.17 --hash=sha256:4e0a221dde2c589b82977bed802efd71cd5eb67a380347b732e02735e597f586
+cryptography==47.0.0 --hash=sha256:f5c3296dab66202f1b18a91fa266be93d6aa0c2806ea3d67762c69f60adc71aa
+fastapi==0.115.0
+h11==0.16.0
+httpcore==1.0.9
+httptools==0.9.0
+httpx==0.27.2
+idna==3.20
+imageio-ffmpeg==0.8.2 --hash=sha256:c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7
+iniconfig==2.3.1
+numpy==2.5.4 --hash=sha256:a7b1b6353e36a7e50de2973a38d705c88ee93adcf120673cee7f45a4a3fa223a
+packaging==26.3
+pefile==2023.2.7
+pillow==12.3.0 --hash=sha256:a2b55dd6b2a4c4b7d87ffa56bdb33fdc5fdb9a462173861a7bc097f17d91cb09
+pluggy==1.7.0
+psutil==7.2.2 --hash=sha256:eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988
+pycparser==3.12 --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e
+pydantic==2.9.2
+pydantic-core==2.23.4
+pygments==2.21.0
+pyinstaller==6.16.0
+pyinstaller-hooks-contrib==2026.10
+pypdf==5.9.0
+pyperclip==1.11.0 --hash=sha256:299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273
+pytest==8.4.2
+python-dotenv==1.2.4
+python-multipart==0.0.12
+pywin32==312 --hash=sha256:b457f6d628a47e8a7346ce22acb7e1a46a4a78b52e1d17e1af56871bd19a93bc
+pywin32-ctypes==0.2.3
+pyyaml==6.0.2
+qrcode==8.2 --hash=sha256:16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f
+setuptools==84.2.1
+sniffio==1.3.1
+starlette==0.38.6
+typing-extensions==4.16.0
+uiautomation==2.0.29 --hash=sha256:5dd51c9e77e70470142a13d903be67f256c445e7cf20b47ada0ece2bdaff9f32
+uvicorn==0.32.0
+watchfiles==1.3.0
+websockets==17.4
+winsdk==1.0.0b10 --hash=sha256:8231ce5f16e1fc88bb7dda0adf35633b5b26101eae3b0799083ca2177f03e4e5
+zstandard==0.25.0 --hash=sha256:ffef5a74088f1e09947aecf91011136665152e0b4b359c42be3373897fb39b01

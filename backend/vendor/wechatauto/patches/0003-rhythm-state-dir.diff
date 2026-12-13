@@ -1,0 +1,11 @@
+--- a/wechatauto/rhythm.py
++++ b/wechatauto/rhythm.py
+@@ -40,7 +40,7 @@
+ 
+ from wechatauto.logger import wxlog
+ 
+-STATE_DIR = os.path.join(os.path.expanduser('~'), '.wechatauto')
++STATE_DIR = (os.path.join(os.environ['WECHATAUTO_STATE_DIR'], 'home') if os.environ.get('WECHATAUTO_STATE_DIR') else os.path.join(os.path.expanduser('~'), '.wechatauto'))
+ STATE_FILE = os.path.join(STATE_DIR, 'rhythm.json')
+ 
+ 

@@ -1,0 +1,72 @@
+--- a/wechatauto/db.py
++++ b/wechatauto/db.py
+@@ -39,6 +39,14 @@
+ 
+ from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+ from wechatauto.logger import wxlog
++
++
++def _wechatauto_db_root() -> str:
++    """Stella patch: keep decrypted databases and keys under the host data dir."""
++    state = os.environ.get("WECHATAUTO_STATE_DIR")
++    if state:
++        return os.path.join(state, "database")
++    return os.path.join(tempfile.gettempdir(), "wechatauto_db")
+ 
+ PAGE_SZ = 4096
+ RESERVE_SZ = 80  # IV(16) + HMAC(64)
+@@ -510,7 +518,7 @@
+         self.account = account or self._pick_account()
+         self.account_dir = os.path.join(self.db_dir, self.account)
+         self.workdir = workdir or os.path.join(
+-            tempfile.gettempdir(), "wechatauto_db", self.account
++            _wechatauto_db_root(), self.account
+         )
+         self.keys_file = keys_file or os.path.join(self.workdir, "keys.json")
+         self._keys: Dict[str, bytes] = {}
+@@ -615,7 +623,7 @@
+         def probe(acct: str):
+             """在不动全局状态的前提下，试算某账号可用库数。"""
+             acct_dir = os.path.join(self.db_dir, acct)
+-            workdir = os.path.join(tempfile.gettempdir(), "wechatauto_db", acct)
++            workdir = os.path.join(_wechatauto_db_root(), acct)
+             keys_file = os.path.join(workdir, "keys.json")
+             saved = (self.account, self.account_dir, self._db_files, self.workdir,
+                      self.keys_file, self._keys)
+@@ -699,7 +707,7 @@
+                     oa = os.path.basename(other)
+                     if oa != self.account:
+                         cache_paths.append(os.path.join(
+-                            tempfile.gettempdir(), "wechatauto_db", oa, "keys.json"))
++                            _wechatauto_db_root(), oa, "keys.json"))
+             except Exception:
+                 pass
+             for cp in cache_paths:
+@@ -1026,7 +1034,7 @@
+                      self.keys_file, self._keys)
+             try:
+                 self.account, self.account_dir = acct, d
+-                self.workdir = os.path.join(tempfile.gettempdir(), "wechatauto_db", acct)
++                self.workdir = os.path.join(_wechatauto_db_root(), acct)
+                 self.keys_file = os.path.join(self.workdir, "keys.json")
+                 self._db_files = self._collect_db_files()
+                 if not self._db_files:
+@@ -1055,7 +1063,7 @@
+         self.account = acct
+         self.account_dir = os.path.join(self.db_dir, acct)
+         self._keys, self._db_files = keys, files
+-        self.workdir = os.path.join(tempfile.gettempdir(), "wechatauto_db", acct)
++        self.workdir = os.path.join(_wechatauto_db_root(), acct)
+         self.keys_file = os.path.join(self.workdir, "keys.json")
+         try:
+             os.makedirs(self.workdir, exist_ok=True)
+@@ -1210,6 +1218,9 @@
+         所以一份有效的缓存本可跨更新长期复用。优先用环境变量
+         ``WECHATAUTO_KEYS_DIR``，否则用 ``%LOCALAPPDATA%\\wechatauto_keys``。
+         """
++        state = os.environ.get("WECHATAUTO_STATE_DIR")
++        if state:
++            return [os.path.join(state, "keys")]
+         dirs = []
+         env = os.environ.get("WECHATAUTO_KEYS_DIR")
+         if env:

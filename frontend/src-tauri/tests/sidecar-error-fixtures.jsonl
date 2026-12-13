@@ -1,0 +1,17 @@
+{"type":"error","protocol":1,"error":{"code":"INVALID_ARGUMENTS","message":"启动参数无效，必须提供绝对数据目录"}}
+{"type":"error","protocol":1,"error":{"code":"INIT_TIMEOUT","message":"等待宿主初始化超时"}}
+{"type":"error","protocol":1,"error":{"code":"INIT_REQUIRED","message":"宿主尚未提供初始化信息"}}
+{"type":"error","protocol":1,"error":{"code":"INVALID_FRAME","message":"宿主协议帧无效"}}
+{"type":"error","protocol":1,"error":{"code":"FRAME_TOO_LARGE","message":"宿主协议帧超过大小限制"}}
+{"type":"error","protocol":1,"error":{"code":"PROTOCOL_UNSUPPORTED","message":"宿主协议版本不受支持"}}
+{"type":"error","protocol":1,"error":{"code":"API_KEY_INVALID","message":"宿主密钥格式无效"}}
+{"type":"error","protocol":1,"error":{"code":"DATA_DIR_INVALID","message":"数据目录无效或不可写"}}
+{"type":"error","protocol":1,"error":{"code":"DATA_DIR_IN_USE","message":"数据目录已被另一个后端占用"}}
+{"type":"error","protocol":1,"error":{"code":"BIND_FAILED","message":"无法绑定本机服务端口"}}
+{"type":"error","protocol":1,"error":{"code":"ACTIVE_ROLE_INVALID","message":"已保存的活动角色丢失或损坏"}}
+{"type":"error","protocol":1,"error":{"code":"RUNTIME_INIT_FAILED","message":"本地运行时初始化失败"}}
+{"type":"error","protocol":1,"error":{"code":"STARTUP_FAILED","message":"本地服务启动失败"}}
+{"type":"error","protocol":1,"error":{"code":"STARTUP_TIMEOUT","message":"本地服务启动超时"}}
+{"type":"error","protocol":1,"error":{"code":"SERVER_FAILED","message":"本地 HTTP 服务意外退出"}}
+{"type":"error","protocol":1,"error":{"code":"SHUTDOWN_FAILED","message":"本地服务清理失败"}}
+{"type":"error","protocol":1,"error":{"code":"SHUTDOWN_TIMEOUT","message":"本地服务退出超时"}}

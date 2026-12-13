@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend / Tauri
+node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+frontend/src-tauri/binaries/*.exe
+frontend/scripts/release-check.private.txt
+
+# Local data & secrets
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sor
+*.bak
+.env
+.env.local
+cookies.txt

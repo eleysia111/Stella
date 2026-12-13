@@ -1,0 +1,23 @@
+{
+  "flavor": "release",
+  "binary": "stella-backend-x86_64-pc-windows-msvc.exe",
+  "sha256": "d82c1e65ec2fbe52586e24f22ec71de3f7d4d4bc8d274fc7f9e3cd26c01e8451",
+  "bytes": 56388356,
+  "protocol": 1,
+  "api_revision": "0003aa1f5171fb29c36bfea5d72948aada7ca4a5",
+  "core_revision": "29bba1d7a3ab3f028a15edfcc9add25b23a6cca3",
+  "signed": false,
+  "source": "D:/project/backend/dist/sidecar-release/stella-backend-x86_64-pc-windows-msvc.exe",
+  "ffmpeg": {
+    "binary": "ffmpeg-x86_64-pc-windows-msvc.exe",
+    "sha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "bytes": 105423872,
+    "wheel": "imageio_ffmpeg-0.8.2-py3-none-win_amd64.whl",
+    "wheel_sha256": "c5d528e1daa9c17c71d7a600c31e1a0983ca739a20dd014159b2b7431b0b1ea7",
+    "notices": {
+      "ffmpeg-COPYING.GPLv3.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "ffmpeg-SOURCE.txt": "ddee4584519607a9d9f5214bf3cb9ff3436613d7c3bd94612a3b3362442d8771"
+    },
+    "source": "D:/project/backend/dist/sidecar-release"
+  }
+}

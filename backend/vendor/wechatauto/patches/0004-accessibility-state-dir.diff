@@ -1,0 +1,12 @@
+--- a/wechatauto/accessibility.py
++++ b/wechatauto/accessibility.py
+@@ -105,7 +105,8 @@
+ # gate 扫描结果按 DLL 身份落盘。必须落盘而不是只留 lru_cache：本库的典型用法
+ # 是一个脚本一个新 Python 进程，进程内缓存在这种用法下等于没有——每次启动都
+ # 重扫一遍 198MB 的 Weixin.dll（实测 8 秒，慢机上更像卡死）。
+-GATE_CACHE_FILE = os.path.join(os.path.expanduser('~'), '.wechatauto',
++GATE_CACHE_FILE = os.path.join(os.path.join(os.environ['WECHATAUTO_STATE_DIR'], 'home') if os.environ.get('WECHATAUTO_STATE_DIR')
++                                else os.path.join(os.path.expanduser('~'), '.wechatauto'),
+                                'gate_cache.json')
+ _GATE_CACHE: Optional[Dict[str, dict]] = None
+ 

@@ -1,0 +1,108 @@
+{
+  "upstream_url": "https://github.com/fanyuantaier/wechatauto-replica",
+  "revision": "eb502a43d9b2362d30434220b188274619ce7880",
+  "version": "1.2.7.0",
+  "archive_format": "stella-sorted-path-bytes-v1",
+  "archive_sha256": "63f53bbf8498584f9abd5514a9bf42f35dc7fe4f61ac10e6ab34712c89b4bdd2",
+  "license": "Apache-2.0",
+  "license_files": [
+    "Apache-2.0.txt",
+    "NOTICE.wechatauto"
+  ],
+  "packaged_at": "2026-11-16",
+  "reviewer": "Claude（K4 实现者，待用户复核）",
+  "excluded": [
+    "wechatauto/demo.py",
+    "wechatauto/demo_*",
+    "wechatauto/cli.py",
+    "wechatauto/__main__.py",
+    "wechatauto/diagnose_keys.py",
+    "tools/",
+    "docs/",
+    ".venv/"
+  ],
+  "files": {
+    "wechatauto/__init__.py": "2083babe6b541e740814a5ab82dad7fe2a69009c157f8f5c8ac3996f614a7380",
+    "wechatauto/accessibility.py": "045bbf826a1bab8410886090988a3e32afdec403b4beec6b64c0406c47830f38",
+    "wechatauto/assets/__init__.py": "eeedfa39ffa21c4146d86677073099303a1993571f445dee4a481e24eb268d2e",
+    "wechatauto/assets/moments_more_dark.png": "b7e8d743fc50b188f7d06177a1bd0cd8ea02897fa3fcb5df884da3e0996c0bb5",
+    "wechatauto/assets/moments_more_light.png": "41fbefcc17be937bb3126616ab080e7fc626e13ea07cf72b5d636acc6ed6bc96",
+    "wechatauto/assets/moments_send.png": "234e3c0f5cecb6327a031636131747838cdd9c5c637dbc0e4a9ee9c421df7bb1",
+    "wechatauto/db.py": "39d539b2450ab0859354f7ced2ff8bcee9347db26fe5d744b37c3c3fe5c4887b",
+    "wechatauto/emoticon.py": "0f4fba32a51d55cd0b0b21cd3364e79dd993cc6dbfe4666cb0f1a3e8e4ee9155",
+    "wechatauto/exceptions.py": "d32f932bf8ffc446760e0532e0ed7e3c92a3a257a13bc0420623430e31cd48aa",
+    "wechatauto/forward.py": "93164397c7b821dfb7181e6ac7724446b05f075d0c6ac37c596cc78c4df7056a",
+    "wechatauto/guia.py": "327dab150374881d1bb51cff1fbe093d5c82f656b0b2c151f60f85ae2fdb5df0",
+    "wechatauto/labels.py": "fcfcd76aaf9b74750acd8352fb28ffd5554eb31365076b24554084b8480d027b",
+    "wechatauto/languages.py": "75718fc0a5f797646f7501e115a9fa925a734e56637b42c6959f028d9586f578",
+    "wechatauto/logger.py": "bc0f1324fa5c370ab952080c54fe3cccabb11e2c423924c68336abaa12da292a",
+    "wechatauto/media.py": "09c62398c4e248f3b4c9a468329896fdc41d12c5b5ef2fd1f35db8bf901efd1a",
+    "wechatauto/moment.py": "1f64ed46d065e620bb2bb245c89503a6b1c0ccebb6e49b7fc314fe8afe4e0913",
+    "wechatauto/moment_observer.py": "fd71f4b964feda78f58a9b3e906f36f888537d0c1b55e105922a27c27a2a670e",
+    "wechatauto/msgs/__init__.py": "3de4bd2f1fe49981ae35bd353be1cf69f8832bb2600d014d2a0f0e25285153b3",
+    "wechatauto/msgs/base.py": "a6bb817a09c598d679d581181eb1e3b6488bd3a9429d9d2b09025d65e8cfc0a2",
+    "wechatauto/msgs/friend.py": "6a7596f659eb08fc1950fa3b01565b8efc3f04533e93c5456cc10dc382bd7cf2",
+    "wechatauto/msgs/mattr.py": "dc12aa2b0b427c415b91b3a9eaaaf8997342e3052f1ce1ef1e411dfddd3dd6bf",
+    "wechatauto/msgs/msg.py": "9b01be40d94c7b4d95088fa2432ff4ee16e3cfc66f62d5cb9dab434a3602a0ff",
+    "wechatauto/msgs/mtype.py": "336d76a8314f411dea4cc125aa00cce4bafc56dcfb939f5222e3fee9224f1f93",
+    "wechatauto/msgs/self.py": "60528117648e9ebbe3462115a7ac8a3968e2e9a480184f06e4bdadbaaf30b676",
+    "wechatauto/param.py": "61e17cd1ec03203d5881c94335fa6c35ab82ca97fdda3defacdf314925d8aa29",
+    "wechatauto/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "wechatauto/recall.py": "ca57d4f3b9fb4930aaf465082818bd8654327378a9237bbd7efbd7d8b43fd1ae",
+    "wechatauto/remark.py": "2f5de234286e73e1753fce405211ce01e43d3f8c4d6d216c1d510162d4acce7d",
+    "wechatauto/rhythm.py": "637f7582256d642526fa831220070ec56a3363878de5a9e8f837e97feac60764",
+    "wechatauto/sender.py": "0e562c9b0ec2623933f2e3f5db933c9a4a9e4eb9c046fab68608a048c63063b9",
+    "wechatauto/stella_bridge.py": "717c9ec21a91c66b68e3edff926b217e44cb7c89bd5d615b8fed86af64d30260",
+    "wechatauto/ui/__init__.py": "d2d3ff24eaaf3da086b5ef0c49a449ccffb19096770a5e5da4f0b99b0926e171",
+    "wechatauto/ui/base.py": "ae2762f8e48237397f87de45bfc33d00db98257a5b598b7425e8ffdaaaae398b",
+    "wechatauto/ui/chatbox.py": "b6a8ac334c6b2c59f88a1dbb18edcf447bd9dcf08977c00d34f7db38fbac5d45",
+    "wechatauto/ui/component.py": "c56e432575cfb33d711ebd738b14063c7cc841899abe11e565318ce75bdafc67",
+    "wechatauto/ui/main.py": "6361c9c90b1d7de7ae74fdaa3d24aba429f5657e36791cfe4cb740033706fcf5",
+    "wechatauto/ui/navigationbox.py": "fc6db41d348e27e620251700056168e08428a49ab4c4d2f788567b683b9d42a9",
+    "wechatauto/ui/sessionbox.py": "da8def83e021e700e4e878ad347bcb4134a9291a31e28e03fa1d657e9b2d9ef3",
+    "wechatauto/uia/__init__.py": "050f551f152632641164afaafa6ba29b3b09e48793b301a027ffcebd3f15ce21",
+    "wechatauto/uia_driver.py": "135a18dddbbe7835bb9325d1812b8513f9c06b6d8b78acc4789411295482b1fe",
+    "wechatauto/utils/__init__.py": "ae573f9b60ed38a7c4c961cc008289f50b457c602f9bba4f84d7ad70517c5d51",
+    "wechatauto/utils/lock.py": "055acb548fd2a7851d75909286bbbfb7820f098adc36a5a00327bceb4d688a56",
+    "wechatauto/utils/tools.py": "a52c18675c493dddb3f64618083660773f4296513e2e77c2493091385f7349ec",
+    "wechatauto/utils/win32.py": "c40ae9bef79121199ea010642346e31e17ee13efc0fc0f625c5e20ed248b50eb",
+    "wechatauto/wx.py": "6b40776aea71087c2261be35e37a3714821890d727fbed0b1d25319a8e67c0f7"
+  },
+  "patches": [
+    {
+      "file": "wechatauto/db.py",
+      "patch": "0001-db-state-dir.diff",
+      "patch_sha256": "36a781c090dc38dbebd0d63ae88536c7aa3f1ca8d1dad0c1182a7d05aae490d2",
+      "result_sha256": "2da14024b971bd367400b2f32631dfc3b844d3cb020a2f415a072ad67c94ee4b",
+      "purpose": "落盘路径改到 WECHATAUTO_STATE_DIR（数据目录/wechatauto/）"
+    },
+    {
+      "file": "wechatauto/guia.py",
+      "patch": "0002-guia-state-dir.diff",
+      "patch_sha256": "6f882f1245a180cbb3eb2c900b807406a895fbd0a87bc813fa5dcfd02d218257",
+      "result_sha256": "938989223af71936d43bb92f647fbfb34503a45b5de2045857b3d45d69fc1ae6",
+      "purpose": "落盘路径改到 WECHATAUTO_STATE_DIR（数据目录/wechatauto/）"
+    },
+    {
+      "file": "wechatauto/rhythm.py",
+      "patch": "0003-rhythm-state-dir.diff",
+      "patch_sha256": "6ba8f545184fe32e8b2d4de52a20e3fb150dc14a12184dd8496c1d91d356866a",
+      "result_sha256": "c617319a14214ae1f844128ae51ba95af27798e6b0a1205966f3382245edcc7e",
+      "purpose": "落盘路径改到 WECHATAUTO_STATE_DIR（数据目录/wechatauto/）"
+    },
+    {
+      "file": "wechatauto/accessibility.py",
+      "patch": "0004-accessibility-state-dir.diff",
+      "patch_sha256": "746356dd2096a79e03481a2a70cb8b3e44c6a9a641a8ddab93aac1757ac450f5",
+      "result_sha256": "ce2501b97679e505b34153639f2b88dd28a0ae52ab015873f80d4707368ced06",
+      "purpose": "落盘路径改到 WECHATAUTO_STATE_DIR（数据目录/wechatauto/）"
+    },
+    {
+      "file": "wechatauto/logger.py",
+      "patch": "0005-logger-state-dir.diff",
+      "patch_sha256": "e56be993452d2097da7382d9102a6ca48a885d3ad7dafcf59302f2d8d85377b7",
+      "result_sha256": "a4e13f238b5b35265c0d8e76d331246bf896942e47628acf2140bc86e3fc93d1",
+      "purpose": "落盘路径改到 WECHATAUTO_STATE_DIR（数据目录/wechatauto/）"
+    }
+  ]
+}

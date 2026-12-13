@@ -1,0 +1,7 @@
+wechatauto-replica
+Copyright the wechatauto-replica authors. Source: https://github.com/fanyuantaier/wechatauto-replica
+Revision eb502a43d9b2362d30434220b188274619ce7880, licensed under the Apache License, Version 2.0 (Apache-2.0.txt).
+
+Stella vendors only the wechatauto/ package source (no demos, CLI, diagnostics, tools or docs).
+Modified files carry the patches listed in wechatauto-source.json; each patch only redirects
+local state (databases, keys, layout, rhythm, gate cache, OCR image, logs) to WECHATAUTO_STATE_DIR.

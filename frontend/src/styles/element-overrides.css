@@ -1,0 +1,204 @@
+/*
+ * Element Plus → Stella token 的唯一映射点（积木规范 §2 第 0 层）。
+ *
+ * 主题 B（2026-11-13）是浅色：不再加载 theme-chalk/dark/css-vars.css，也不再给 <html> 加 dark，
+ * 映射挂在 :root。业务代码与积木都不单独穿透 .el-*。
+ * 加载顺序：element-plus/dist/index.css → 本文件。
+ */
+
+:root {
+  /* ============= 主色与派生色 =============
+   * 浅色主题下 light-N 是「主色与白色按 (10-N)0% 混合」，dark-2 是混 20% 黑。
+   * 必须全部给出，否则 hover、浅底仍是 Element 默认蓝。 */
+  --el-color-primary: var(--color-primary-purple);
+  --el-color-primary-light-3: color-mix(in srgb, var(--color-primary-purple) 70%, white);
+  --el-color-primary-light-5: color-mix(in srgb, var(--color-primary-purple) 50%, white);
+  --el-color-primary-light-7: color-mix(in srgb, var(--color-primary-purple) 30%, white);
+  --el-color-primary-light-8: color-mix(in srgb, var(--color-primary-purple) 20%, white);
+  --el-color-primary-light-9: color-mix(in srgb, var(--color-primary-purple) 10%, white);
+  --el-color-primary-dark-2: color-mix(in srgb, var(--color-primary-purple) 80%, black);
+
+  --el-color-success: var(--color-success);
+  --el-color-success-light-3: color-mix(in srgb, var(--color-success) 70%, white);
+  --el-color-success-light-5: color-mix(in srgb, var(--color-success) 50%, white);
+  --el-color-success-light-7: color-mix(in srgb, var(--color-success) 30%, white);
+  --el-color-success-light-8: color-mix(in srgb, var(--color-success) 20%, white);
+  --el-color-success-light-9: color-mix(in srgb, var(--color-success) 10%, white);
+  --el-color-success-dark-2: color-mix(in srgb, var(--color-success) 80%, black);
+
+  --el-color-warning: var(--color-warning);
+  --el-color-warning-light-3: color-mix(in srgb, var(--color-warning) 70%, white);
+  --el-color-warning-light-5: color-mix(in srgb, var(--color-warning) 50%, white);
+  --el-color-warning-light-7: color-mix(in srgb, var(--color-warning) 30%, white);
+  --el-color-warning-light-8: color-mix(in srgb, var(--color-warning) 20%, white);
+  --el-color-warning-light-9: color-mix(in srgb, var(--color-warning) 10%, white);
+  --el-color-warning-dark-2: color-mix(in srgb, var(--color-warning) 80%, black);
+
+  --el-color-danger: var(--color-error);
+  --el-color-danger-light-3: color-mix(in srgb, var(--color-error) 70%, white);
+  --el-color-danger-light-5: color-mix(in srgb, var(--color-error) 50%, white);
+  --el-color-danger-light-7: color-mix(in srgb, var(--color-error) 30%, white);
+  --el-color-danger-light-8: color-mix(in srgb, var(--color-error) 20%, white);
+  --el-color-danger-light-9: color-mix(in srgb, var(--color-error) 10%, white);
+  --el-color-danger-dark-2: color-mix(in srgb, var(--color-error) 80%, black);
+
+  --el-color-error: var(--color-error);
+  --el-color-error-light-3: color-mix(in srgb, var(--color-error) 70%, white);
+  --el-color-error-light-5: color-mix(in srgb, var(--color-error) 50%, white);
+  --el-color-error-light-7: color-mix(in srgb, var(--color-error) 30%, white);
+  --el-color-error-light-8: color-mix(in srgb, var(--color-error) 20%, white);
+  --el-color-error-light-9: color-mix(in srgb, var(--color-error) 10%, white);
+  --el-color-error-dark-2: color-mix(in srgb, var(--color-error) 80%, black);
+
+  --el-color-info: var(--color-info);
+  --el-color-info-light-3: color-mix(in srgb, var(--color-info) 70%, white);
+  --el-color-info-light-5: color-mix(in srgb, var(--color-info) 50%, white);
+  --el-color-info-light-7: color-mix(in srgb, var(--color-info) 30%, white);
+  --el-color-info-light-8: color-mix(in srgb, var(--color-info) 20%, white);
+  --el-color-info-light-9: color-mix(in srgb, var(--color-info) 10%, white);
+  --el-color-info-dark-2: color-mix(in srgb, var(--color-info) 80%, black);
+
+  /* ============= 背景与填充 ============= */
+  --el-bg-color: var(--color-bg-primary);
+  --el-bg-color-page: var(--color-bg-secondary);
+  --el-bg-color-overlay: var(--color-bg-primary);
+  --el-fill-color-blank: var(--color-bg-primary);
+  --el-fill-color: var(--color-bg-hover);
+  --el-fill-color-light: var(--color-bg-hover);
+  --el-fill-color-lighter: var(--color-bg-tertiary);
+  --el-fill-color-extra-light: var(--color-bg-tertiary);
+  --el-fill-color-dark: var(--color-bg-hover);
+  --el-fill-color-darker: var(--color-bg-hover);
+
+  /* ============= 文字 ============= */
+  --el-text-color-primary: var(--color-text-primary);
+  --el-text-color-regular: var(--color-text-secondary);
+  --el-text-color-secondary: var(--color-text-tertiary);
+  --el-text-color-placeholder: var(--color-text-tertiary);
+  /* disabled 同 tertiary，组件层再配 opacity 区分 */
+  --el-text-color-disabled: var(--color-text-tertiary);
+
+  /* ============= 边框 ============= */
+  --el-border-color: var(--color-border);
+  --el-border-color-light: var(--color-border-light);
+  --el-border-color-lighter: var(--color-border-light);
+  --el-border-color-extra-light: var(--color-border-light);
+  --el-border-color-dark: var(--color-border);
+  --el-border-color-darker: var(--color-border);
+
+  /* ============= 圆角、阴影、过渡 ============= */
+  --el-border-radius-base: var(--radius-md);
+  --el-border-radius-small: var(--radius-sm);
+  --el-border-radius-round: var(--radius-full);
+  --el-box-shadow: var(--shadow-md);
+  --el-box-shadow-light: var(--shadow-md);
+  --el-box-shadow-lighter: var(--shadow-sm);
+  --el-box-shadow-dark: var(--shadow-lg);
+  --el-transition-duration: var(--transition-normal);
+  --el-transition-duration-fast: var(--transition-fast);
+
+  /* ============= 遮罩 =============
+   * Dialog / Drawer 的 .el-overlay 读 --el-overlay-color-lighter，一并指向同一遮罩色；不加模糊。 */
+  --el-mask-color: var(--overlay-mask);
+  --el-overlay-color: var(--overlay-mask);
+  --el-overlay-color-light: var(--overlay-mask);
+  --el-overlay-color-lighter: var(--overlay-mask);
+
+  /* Tooltip effect="dark"：深色底白字（DESIGN.md §5.5） */
+  --el-popper-bg-color-dark: var(--color-text-primary);
+}
+
+/* ============= 弹层 =============
+ * 主题 B：下拉、日历、Popover 接近实底（0.96），不加模糊；浅底上实底更好读（DESIGN.md §5.5）。 */
+.el-popper.is-light,
+.el-picker__popper.el-popper,
+.el-select__popper.el-popper,
+.el-dropdown__popper.el-popper {
+  background: var(--glass-bg-overlay);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.el-popper.is-light > .el-popper__arrow::before,
+.el-picker__popper.el-popper > .el-popper__arrow::before,
+.el-select__popper.el-popper > .el-popper__arrow::before,
+.el-dropdown__popper.el-popper > .el-popper__arrow::before {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+}
+
+/* Tooltip dark：深色底白字。
+ * Element 在 .el-popper 元素本身重新声明了 --el-popper-bg-color-dark，:root 上的覆盖继承不下来，必须在这里再设一次。 */
+.el-popper.is-dark {
+  --el-popper-bg-color-dark: var(--color-text-primary);
+  color: var(--color-on-primary);
+  border: 1px solid var(--color-text-primary);
+}
+
+.el-popper.is-dark > .el-popper__arrow::before {
+  border: 1px solid var(--color-text-primary);
+}
+
+.el-message-box {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ============= 抽屉 ============= */
+.el-drawer {
+  background: var(--color-bg-primary) !important;
+  box-shadow: var(--shadow-lg);
+}
+
+.el-drawer__header {
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+/* ============= 对话框 ============= */
+.el-dialog {
+  background: var(--color-bg-primary) !important;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid var(--color-border-light);
+  margin-right: 0;
+}
+
+.el-dialog__title {
+  color: var(--color-text-primary);
+}
+
+.el-dialog__body {
+  color: var(--color-text-secondary);
+}
+
+.el-dialog__footer {
+  border-top: 1px solid var(--color-border-light);
+}
+
+/* ============= 卡片 ============= */
+.el-card {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--card-line) !important;
+  border-radius: var(--radius-xl);
+  color: var(--color-text-primary);
+}
+
+/* ============= 输入类（B2 §3.5）：冷白实底、微内凹，聚焦时天蓝描边 + 细光环 ============= */
+.el-input__wrapper,
+.el-textarea__inner {
+  box-shadow: 0 0 0 1px var(--color-border) inset, inset 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.el-input__wrapper.is-focus,
+.el-textarea__inner:focus {
+  box-shadow: 0 0 0 1px var(--color-primary-purple) inset, var(--focus-halo);
+}

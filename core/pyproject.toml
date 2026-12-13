@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stella-core"
+version = "0.1.0"
+description = "Independent local-first companion core with long-term memory and deterministic affect"
+requires-python = ">=3.12"
+dependencies = ["pypdf>=5", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+media = ["Pillow>=10"]
+padface = ["qrcode[pil]>=8.2,<9"]
+test = ["pytest>=8", "qrcode[pil]>=8.2,<9"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

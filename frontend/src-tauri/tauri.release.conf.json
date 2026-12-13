@@ -1,0 +1,8 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Stella",
+  "identifier": "com.stella.app",
+  "build": {
+    "beforeBuildCommand": "node scripts/sidecar.mjs verify --lock sidecar.release.json && npm run build"
+  }
+}

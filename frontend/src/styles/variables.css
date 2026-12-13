@@ -1,0 +1,198 @@
+/* Stella Design System - CSS Variables（主题 B2：蓝白釉面，G30） */
+
+:root {
+  /*
+   * 主题 B2（v1.1.9 G30，docs/DESIGN-REFRESH-BRICKS-CONTRACT-DRAFT.md）：在主题 B 的天空底上，主色从紫换成天蓝，
+   * 按钮从胶囊改为圆角矩形，暖灰换成冰雾冷灰蓝。规则见根 DESIGN.md。
+   * 变量名沿用旧主题，只换值：--color-primary-purple 现在是天蓝主色（角色仍是「实心填充」），
+   * --color-primary-cyan 仍是强调色链接蓝（角色仍是「线条」）。
+   * 渐变全站 ≤ 2 种：天空底 --bg-sky，和品牌天蓝 --gradient-brand（按钮 135°、侧栏当前项竖条 180°，同一组色标）。
+   */
+
+  /* ============= 背景层级 ============= */
+  --color-bg-primary: #ffffff;      /* 纸面 */
+  --color-bg-secondary: #f1f6fc;    /* 侧栏、次表面（B2：冷灰蓝，去掉暖米灰） */
+  --color-bg-tertiary: #f7fafe;     /* 输入框、表格、代码块 */
+  --color-bg-hover: #e8f1fb;        /* 悬停 */
+
+  /* ============= 主色与强调 ============= */
+  /* 品牌天蓝两个色标：渐变和实心色都从这里取（B2 §五） */
+  --brand-start: #38bdf8;
+  --brand-end: #2563eb;
+  --color-primary-purple: var(--brand-end); /* 主色：实心填充（开关、选中日期、分页当前页、复选框）；名字沿用 */
+  --color-primary-pressed: #1d4ed8; /* 主色按下、导航当前项文字 */
+  --color-primary-ink: #1e3a5f;     /* 次按钮（冷银）字色 */
+  --color-primary-tint: #e6f0fd;    /* 淡蓝：导航当前项、卡片标题胶囊 */
+  --color-primary-tint-line: #bcd4f3;
+  --color-primary-cyan: #0075de;    /* 强调色链接蓝：焦点、当前 Tab、链接（线条角色） */
+  --color-primary-blue: #0075de;
+  --color-accent-ink: #075985;      /* 辅助按钮（冰蓝实底）字色 */
+  --color-on-primary: #ffffff;      /* 天蓝底上的字 */
+
+  /* ============= 文字层级 ============= */
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #37352f;
+  --color-text-tertiary: #5d5b54;   /* 白底 6.6:1 */
+
+  /* ============= 状态色（白底对比度 ≥ 4.5:1）============= */
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-error: #c92a2a;
+  --color-info: #0075de;
+
+  /* ============= 边框色 ============= */
+  --color-border: #c4d5e8;          /* 输入框、需要看清的分隔 */
+  --color-border-light: #e1ebf6;    /* 表格行线、卡片内分隔 */
+  --card-line: rgba(148, 184, 224, 0.45); /* 卡片描边 */
+
+  /* ============= 记忆层级标记（仅用于带文字的层级标记，同色相加深）============= */
+  --color-layer-episodic: #0e7490;
+  --color-layer-semantic: #b45309;
+  --color-layer-core-profile: #5645d4;
+  --color-layer-event: #5d5b54;
+  --color-layer-belief: #be185d;
+  --color-layer-procedural: #15803d;
+
+  /* ============= 字体 ============= */
+  --font-family-ui: 'Inter', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', system-ui,
+    -apple-system, 'Segoe UI', sans-serif;
+  --font-family-mono: 'Fira Code', Consolas, 'Courier New', monospace;
+
+  /* ============= 字级规范（新界面只用 12 / 14 / 16 / 20 / 24）============= */
+  --font-size-h1: 48px;
+  --font-size-h2: 32px;
+  --font-size-h3: 24px;
+  --font-size-h4: 20px;
+  --font-size-body: 14px;
+  --font-size-small: 12px;
+  --font-size-code: 13px;
+  --font-size-subhead: 16px;
+  --font-size-title: 20px;
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* ============= 行高 ============= */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* ============= 间距系统（8px 基数）============= */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 32px;
+  --spacing-3xl: 48px;
+
+  /* ============= 动画时长 ============= */
+  --transition-fast: 150ms;
+  --transition-normal: 200ms;
+  --transition-slow: 250ms;
+  --easing-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --easing-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --easing-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ============= 圆角 ============= */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;                /* 只给卡片 */
+  --radius-full: 9999px;
+  /* B2：按钮与分段滑块是圆角矩形，不再用胶囊 */
+  --radius-button: 10px;
+  --radius-button-lg: 12px;
+  --radius-segment: 9px;
+
+  /* ============= 阴影（每处 ≤ 2 层）============= */
+  --shadow-sm: 0 1px 2px rgba(15, 15, 15, 0.04);
+  --shadow-md: 0 4px 12px rgba(15, 15, 15, 0.08);
+  --shadow-lg: 0 16px 48px -8px rgba(15, 15, 15, 0.16);
+  --shadow-xl: var(--shadow-lg);
+  /* B2：顶边 1px 镜面高光 + 柔和冷蓝投影（2 层） */
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 10px 28px -14px rgba(30, 64, 124, 0.16);
+
+  /* ============= 毛玻璃 ============= */
+  /* 上限：blur ≤ 16px，表面不透明度 ≥ 0.55，正文对比度 ≥ 4.5:1 */
+  --glass-blur: 12px;
+  --glass-bg: rgba(255, 255, 255, 0.9);      /* 卡片表面（B2：实色白瓷，不用渐变） */
+  --glass-border: var(--card-line);
+  --glass-shadow: var(--card-shadow);
+  /* 下拉 / 日历 / MessageBox 等弹层：接近实底 */
+  --glass-bg-overlay: rgba(255, 255, 255, 0.96);
+
+  /* ============= 按钮（B2 蓝白釉面，契约 §3.1）============= */
+  --glass-button-filter: none;
+  /* 品牌渐变：按钮 135°；侧栏当前项竖条 180°。同一组色标，算一种渐变 */
+  --gradient-brand: linear-gradient(135deg, var(--brand-start) 0%, var(--brand-end) 100%);
+  --gradient-brand-vertical: linear-gradient(180deg, var(--brand-start) 0%, var(--brand-end) 100%);
+  --btn-primary-bg: var(--gradient-brand);
+  --btn-primary-line: rgba(255, 255, 255, 0.42);
+  --btn-primary-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.52), 0 6px 16px -4px rgba(37, 99, 235, 0.36);
+  --btn-primary-shadow-hover: inset 0 1px 0 rgba(255, 255, 255, 0.52), 0 8px 20px -4px rgba(37, 99, 235, 0.42);
+  /* 次按钮：冷银实底（契约里是 180° 白渐变，为守住 ≤ 2 种渐变改为实底，靠顶边高光出质感） */
+  --btn-silver-bg: #f4f8fd;
+  --btn-silver-bg-hover: #ffffff;
+  --btn-silver-line: rgba(125, 162, 206, 0.55);
+  --btn-silver-shadow: inset 0 1px 0 #ffffff, 0 2px 6px rgba(30, 58, 95, 0.08);
+  /* 辅助按钮：冰蓝实底（契约里是第二种天蓝渐变，同理改为实底，避免和主按钮撞色） */
+  --btn-ice-bg: #e0f2fe;
+  --btn-ice-bg-hover: #d3ecfd;
+  --btn-ice-line: rgba(2, 132, 199, 0.45);
+  --btn-ice-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 2px 6px rgba(2, 132, 199, 0.12);
+  /* 危险按钮：绯红浅底实色 */
+  --btn-danger-bg: #fff1f2;
+  --btn-danger-bg-hover: #ffe4e6;
+  --btn-danger-line: rgba(244, 63, 94, 0.45);
+  --btn-danger-ink: #be123c;
+  --btn-danger-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 4px 12px -4px rgba(225, 29, 72, 0.22);
+  /* 顶边 1px 镜面高光：侧栏当前项等非按钮表面用 */
+  --highlight-top: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  /* 按下：内压微阴影 */
+  --btn-pressed-shadow: inset 0 1px 3px rgba(15, 23, 42, 0.16);
+  /* 幽灵 / 文字按钮 */
+  --btn-ghost-hover-bg: rgba(59, 130, 246, 0.09);
+  --btn-ghost-ink: #1e40af;
+  --btn-text-ink: #334155;
+
+  /* 按钮高度 24 / 34 / 40（DESIGN.md §5.1） */
+  --button-height-sm: 24px;
+  --button-height-md: 34px;
+  --button-height-lg: 40px;
+
+  /* ============= 遮罩 ============= */
+  --overlay-mask: rgba(15, 15, 15, 0.32);
+
+  /* ============= 焦点框 ============= */
+  --focus-ring: 2px solid var(--color-primary-cyan);
+  /* B2 §3.5：输入类聚焦时的细冰蓝光环（与 1px 描边合计 2 层） */
+  --focus-halo: 0 0 0 3px rgba(59, 130, 246, 0.16);
+
+  /* ============= 发光：主题 B 取消外发光，只保留强调色细描边 ============= */
+  --glow-color: var(--color-primary-cyan);
+  --glow-border: 1px solid rgba(56, 189, 248, 0.55); /* B2：强调卡片、可悬停卡片的描边 */
+  --glow-shadow: none;
+
+  /* ============= 背景：天空底（全站两种渐变之一）============= */
+  --bg-sky: linear-gradient(180deg, #d6e8fa 0%, #eef5fd 40%, #ffffff 78%);
+
+  /* ============= 3D 星图深色画布区（DESIGN.md §7）============= */
+  --canvas-3d-bg: #0a1530;
+  --canvas-3d-surface: rgba(10, 21, 48, 0.72);
+  --canvas-3d-line: rgba(226, 232, 240, 0.16);
+  --canvas-3d-text: #e2e8f0;
+  --canvas-3d-text-muted: #a9b4c6;
+
+  /* ============= 其他 ============= */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}

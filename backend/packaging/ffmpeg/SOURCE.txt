@@ -1,0 +1,27 @@
+FFmpeg bundled with Stella
+==========================
+
+This program ships an unmodified copy of FFmpeg as a separate executable (ffmpeg.exe, next to
+this file). Stella runs it as its own process to read video frames and to combine audio and
+video; Stella's own code is not linked with it.
+
+Version
+  ffmpeg version 9.0.2-essentials_build-www.gyan.dev
+  (check with: ffmpeg.exe -version, first line)
+  Taken from the Python package imageio-ffmpeg 0.8.2 (file ffmpeg-win-x86_64-v9.0.2.exe),
+  SHA-256 3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec
+
+License
+  This build is configured with --enable-gpl --enable-version3, so it is distributed under the
+  GNU General Public License, version 3. The full text is in ffmpeg-COPYING.GPLv3.txt next to
+  this file.
+
+Where to get the source code
+  - The build and its exact configuration: https://www.gyan.dev/ffmpeg/builds/
+    (the "essentials" build, release 9.0.2; the page lists the version and source of every
+    library included in the build)
+  - FFmpeg source code: https://ffmpeg.org/download.html
+    (release 9.0.2 source archive)
+  - GPL libraries included in this build, among others: libx264 (https://code.videolan.org/videolan/x264),
+    libx265 (https://bitbucket.org/multicoreware/x265_git), libxvid, librubberband, libvidstab.
+    The full list is the "configuration:" line printed by ffmpeg.exe -version.

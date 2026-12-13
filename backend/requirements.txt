@@ -1,0 +1,32 @@
+# Web Framework
+fastapi==0.115.0
+starlette==0.38.6
+uvicorn[standard]==0.32.0
+
+# Data Validation
+pydantic==2.9.2
+
+# HTTP Client
+httpx==0.27.2
+
+# YAML Support (for roles import/export)
+pyyaml==6.0.2
+Pillow==12.3.0
+
+# QR code for the Bilibili scan login (D27 §6.3, Q27 = A, user-approved 2026-12-10).
+# qrcode is BSD-licensed, pure Python; renders through Pillow above. Its only Windows
+# dependency, colorama, is already locked in packaging/constraints-win-x64.txt.
+qrcode==8.2
+
+# D28 §7 (Q32 = A, user-decided 2026-12-12): imageio-ffmpeg's bundled ffmpeg 9.0.2, run as a
+# subprocess for frames and muxing. Wrapper BSD-2-Clause; the ffmpeg build is GPLv3 (user
+# accepted shipping it). No Python dependencies. The binary is checked by SHA256 before use
+# (app/bilibili_video.py FFMPEG_SHA256).
+imageio-ffmpeg==0.8.2
+
+# CORS and Security
+python-multipart==0.0.12
+cryptography==47.0.0
+
+# Test environment
+pytest==8.4.2
